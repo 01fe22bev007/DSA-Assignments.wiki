@@ -144,5 +144,15 @@ x=x-y;
 printf("after swapping\n x=%d\n y=%d\n",x,y);
 }
 
-
 ***
+## 11
+#include<stdio.h>
+main()
+{
+int x,y,sub;
+printf(" Enter the two required numbers ");
+scanf("%d%d",&x,&y);
+sub=a-b;
+printf("the result is %d");
+}
+
