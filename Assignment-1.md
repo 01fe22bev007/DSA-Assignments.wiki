@@ -145,25 +145,15 @@ printf("after swapping\n x=%d\n y=%d\n",x,y);
 ***
 ## 10
 #include<stdio.h>
-
-struct student{
-int rno;
-char name[20];
-float perc;};
-
 main()
 {
-
-struct student a;
-printf("enter rno=");
-scanf("%d",&a.rno);
-fflush(stdin);
-printf("enter name=");
-gets(a.name);
-printf("enter perc=");
-scanf("%f",&a.perc);
-printf("%d\t%s\t%f\n",a.rno,a.name,a.perc);
-}
+int i,n;
+printf("enter how many natural numbers\n");
+scanf("%d",&n);
+printf("the even numbers are\n");
+for(i=2;i<=n;i=i+2)
+{printf("%d\n",i);
+}}
 
 
 ***
