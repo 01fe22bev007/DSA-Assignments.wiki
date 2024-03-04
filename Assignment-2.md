@@ -34,28 +34,19 @@ printf("not armstrong no");
 ***
 ## 3
 #include<stdio.h>
-
-struct student{
-int rno;
-char name[20];
-float perc;};
-
 main()
 {
+int i,n;
+printf("enter how many natural numbers\n");
+scanf("%d",&n);
+printf("the even numbers are\n");
+for(i=2;i<=n;i=i+2)
+{printf("%d\n",i);
+}}
 
-struct student a={1,"abc",90};
-struct student *p;
-
-p=&a;
-
-printf("%d",p->rno);
-printf("%s",p->name);
-printf("%f",p->perc);
-}
 
 ***
 ## 4
-#include<stdio.h>
 
 #include<stdio.h>
 main()
