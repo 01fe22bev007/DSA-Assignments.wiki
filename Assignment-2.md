@@ -1,20 +1,15 @@
 ## 1
 #include<stdio.h>
-int Addition(int A, int B);
+#include<math.h>
 main()
 {
-int A,B,sum;
-printf("enter two numbers\n");
-scanf("%d%d",&A,&B);
-
-sum=Addition(A,B);
-printf("Sum of two numbers is %d",sum);
-}
-int Addition(int A,int B)
-{
-    int sum;
-    sum=A+B;
-    return sum;
+float a,b,c,s,area;
+printf("enter 3\n");
+scanf("%f%f%f",&a,&b,&c);
+s=(a+b+c)*0.5;
+printf("semi_perimeter=%f",s);
+area=sqrt(s*(s-a)*(s-b)*(s-c));
+printf("area of triangle=%f",area);
 }
 
 ***
@@ -62,66 +57,45 @@ printf("%f",p->perc);
 ## 4
 #include<stdio.h>
 
-typedef struct rectagle{
-int l,b,a;
-}RECT;
-
+#include<stdio.h>
 main()
 {
-RECT r;
-RECT *p;
-
-p=&r;
-scanf("%d%d",&p->l,&p->b);
-p->a=p->l*p->b;
-printf("%d %d %d",p->l,p->b,p->a);
-
+float r,volume;
+printf("enter a value of r\n");
+scanf("%f",&r);
+volume=(4*3.142)/3*pow(r,3);
+printf("volume of sphere=%f",volume);
 }
+
 
 ***
 ## 5
 #include<stdio.h>
-#include<string.h>
 main()
 {
-    char a[20];
-    char temp[20];
-    printf("enter the string=");
-    gets(a);
-
-    strcpy(temp,a);
-    strrev(a);
-
-    if(strcmp(a,temp)==0)
-    {
-        printf("it is a palindrome");
-    }
-    else
-    {
-        printf("its not a palindrome");
-    }
-
+int num;
+printf("enter the number\n");
+scanf("%d",&num);
+if(num<0)
+{printf("the number is negative\n");
 }
+else
+{printf("the number is positive\n");}}
+
 
 ***
 ## 6
 #include<stdio.h>
-#include<stdlib.h>
-void main()
+main()
 {
-    int i,n,*p,sum=0;
-    printf("Enter number of elements\n");
-    scanf("%d",&n);
-    p=(int*)calloc(n,sizeof(int));
-    printf("enter elements of array\n");
-    for(i=0;i<n;i++)
-    {
-        scanf("%d",p+i);
-        sum+=*(p+i);
-
-    }
-    printf("sum=%d",sum);
-    free(p);}
+int num;
+printf("enter the number\n");
+scanf("%d",&num);
+if(num%3==0 && num%5==0)
+{ printf("the number is divisible by both 3 and 5\n");
+}
+else
+{ printf("the number is not divisible by 3 and 5\n");}}
 
 
 ***
@@ -129,72 +103,38 @@ void main()
 #include<stdio.h>
 main()
 {
-    FILE *fp=fopen("sample.txt","w");
-    char ch='p';
-    fputc(ch,fp);
-    char y='a';
-    fputc(y,fp);
-    printf("data saved into file");
-    fclose(fp);
+float miles,km;
+printf("enter the value of miles\n");
+scanf("%f",&miles);
+km=miles*1.6;
+printf("kilometers=%f",km);
 }
+
 
 ***
 ## 8
 #include<stdio.h>
-struct player
+main()
 {
-    char t_name[20];
-    char p_name[20];
-    int high_score;
-
-};
-
-void main()
-{
-    struct player *p,p1;
-    p=&p1;
-    printf("enter team name,player name and high score\n");
-    scanf("%s%s%d",p->t_name,p->p_name,&p->high_score);
-    printf("Team name:%s\nPlayer name:%s\nHighest score:%d",p->t_name,p->p_name,p->high_score);
+float l,b,area;
+printf("enter 2 numbers\n");
+scanf("%f%f",&l,&b);
+area=l*b;
+printf("area of rectangle=%f",area);
 }
+
 
 ***
 ## 9
 #include<stdio.h>
-struct node
+main()
 {
-    int data;
-    struct node *next;
-};
+float base,height,area;
+printf("enter base and height\n");
+scanf("%f%f",&base,&height);
+area=(float)1/2*base*height;
+printf("area=%f\n",area);}
 
-struct node *top;
-void main()
-{
-    int choice,item;
-    do
-    {   printf("Enter the item which you want to insert\n");
-        scanf("%d",&item);
-        push(item);
-        printf("Press 0 to insert more\n");
-        scanf("%d",&choice);
-    }while(choice==0);
-}
-
-void push(int item)
-{
-    struct node *ptr=(struct node *)malloc(sizeof(struct node *));
-    if(ptr==NULL)
-    {
-        printf("OVERFLOW\n");
-    }
-    else
-    {
-        ptr->data=item;
-        ptr->next=top;
-        top=ptr;
-        printf("Node inserted\n");
-    }
-}
 
 ***
 ## 10
